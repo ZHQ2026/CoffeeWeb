@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fig &amp; Filter — Home</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <div class="header-container">
+      <a href="index.html" class="brand-logo">Fig &amp; Filter</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">☰</button>
+      <nav class="nav-menu" id="navMenu">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="menu.html" class="nav-link">Menu</a>
+        <a href="catering.html" class="nav-link">Catering</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="visit.html" class="nav-link">Visit</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <h1>Fig &amp; Filter</h1>
+      <p>Roasted here. Baked here. Poured for you.</p>
+      
+      <img src="images/hero-espresso-pour.jpg" alt="Espresso pouring from the portafilter into a white cup at the Fig &amp; Filter counter" class="aspect-16-9">
+    </section>
+
+    <section>
+      <p>Open Tuesday to Sunday, 7:30am – 5:00pm · 8 Chalk Lane · <a href="visit.html" class="btn-primary">Find us →</a></p>
+    </section>
+
+    <section>
+      <h2>Three reasons to visit</h2>
+
+      <h3>We roast our own.</h3>
+      <p>Small batches, twice a week, in the machine you can see from the counter. If you can smell it, it was probably roasted within the last few days.</p>
+
+      <h3>The kitchen doesn't cut corners.</h3>
+      <p>Everything in the pastry case was made on site that morning. When the almond croissants run out, they run out.</p>
+
+      <h3>Stay as long as you like.</h3>
+      <p>Big tables, honest wifi, and nobody hovering to turn your seat. Laptops welcome on weekdays; humans welcome always.</p>
+    </section>
+
+    <section>
+      <img src="images/latte-art.jpg" alt="Close-up of heart-shaped latte art in a Fig &amp; Filter cup" class="aspect-1-1">
+      <p>Hungry already? <a href="menu.html" class="secondary-link">See the full menu →</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-container">
+      <p><strong>Fig &amp; Filter</strong></p>
+      <p>8 Chalk Lane</p>
+      <p>Open Tuesday to Sunday, 7:30am – 5:00pm</p>
+    </div>
+  </footer>
+
+  <script>
+    const navToggle = document.getElementById('navToggle');
+    const navMenu = document.getElementById('navMenu');
+    navToggle.addEventListener('click', () => {
+      navMenu.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>

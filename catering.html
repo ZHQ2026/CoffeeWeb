@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fig &amp; Filter — Catering</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <div class="header-container">
+      <a href="index.html" class="brand-logo">Fig &amp; Filter</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">☰</button>
+      <nav class="nav-menu" id="navMenu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="menu.html" class="nav-link">Menu</a>
+        <a href="catering.html" class="nav-link active">Catering</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="visit.html" class="nav-link">Visit</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>Catering</h1>
+
+    <img src="images/catering-spread.jpg" alt="A catering spread of filled croissants and canapés on serving stands" class="aspect-3-2">
+
+    <section>
+      <h2>Intro</h2>
+      <p>We cater meetings, workshops, and office mornings within a 5km radius. Everything is made in our kitchen the same morning it's delivered. Order by 2:00pm the day before; for the Full Spread, give us two working days.</p>
+    </section>
+
+    <section>
+      <h2>Packages</h2>
+
+      <div class="card">
+        <h3 class="card-title">The Coffee Run</h3>
+        <div class="card-price">$9 per person</div>
+        <p>For meetings that just need good coffee.</p>
+        <ul>
+          <li>A 2.5L flask of batch-brew filter per 8 people</li>
+          <li>Oat and dairy milk, cups, and sugar included</li>
+          <li>Add a flask of chai for $12</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3 class="card-title">The Morning Tea</h3>
+        <div class="card-price">$16 per person</div>
+        <p>The one most offices reorder.</p>
+        <ul>
+          <li>Batch-brew filter as above</li>
+          <li>Two bakery items per person (croissants, scones, cookie of the day)</li>
+          <li>Seasonal fruit platter</li>
+          <li>Minimum 6 people</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3 class="card-title">The Full Spread</h3>
+        <div class="card-price">$28 per person</div>
+        <p>For workshops, planning days, and celebrations.</p>
+        <ul>
+          <li>Everything in The Morning Tea</li>
+          <li>Sandwich platter (halloumi and roast vegetable, chicken schnitzel)</li>
+          <li>Fresh orange juice and house lemonade</li>
+          <li>Minimum 10 people, two working days' notice</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>How to order</h2>
+      <p>Email <strong>catering@figandfilter.example</strong> with your date, headcount, delivery address, and any dietary needs. We confirm within one working day. Delivery is free within 5km; we drop off, set up, and collect the kit the same afternoon.</p>
+    </section>
+
+    <section>
+      <a href="mailto:catering@figandfilter.example" class="btn-primary">Order catering →</a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-container">
+      <p><strong>Fig &amp; Filter</strong></p>
+      <p>8 Chalk Lane</p>
+      <p>Open Tuesday to Sunday, 7:30am – 5:00pm</p>
+    </div>
+  </footer>
+
+  <script>
+    const navToggle = document.getElementById('navToggle');
+    const navMenu = document.getElementById('navMenu');
+    navToggle.addEventListener('click', () => {
+      navMenu.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>

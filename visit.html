@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fig &amp; Filter — Visit</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <div class="header-container">
+      <a href="index.html" class="brand-logo">Fig &amp; Filter</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">☰</button>
+      <nav class="nav-menu" id="navMenu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="menu.html" class="nav-link">Menu</a>
+        <a href="catering.html" class="nav-link">Catering</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="visit.html" class="nav-link active">Visit</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>Visit Us</h1>
+
+    <img src="images/storefront.jpg" alt="The Fig &amp; Filter corner shopfront with deep-green window frames and a pavement table" class="aspect-16-9">
+
+    <section>
+      <h2>Address</h2>
+      <p>Fig &amp; Filter<br>
+      8 Chalk Lane (corner of Weaver Street)</p>
+    </section>
+
+    <section>
+      <h2>Opening hours</h2>
+      <div class="table-responsive">
+        <table>
+          <thead>
+            <tr>
+              <th>Day</th>
+              <th>Hours</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Monday</td>
+              <td>Closed</td>
+            </tr>
+            <tr>
+              <td>Tuesday – Friday</td>
+              <td>7:30am – 5:00pm</td>
+            </tr>
+            <tr>
+              <td>Saturday – Sunday</td>
+              <td>8:00am – 5:00pm</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Kitchen closes 3:30pm daily. Public holidays: check our door or email us.</p>
+    </section>
+
+    <section>
+      <h2>How to find us</h2>
+      <p>We're the corner shopfront with the deep-green window frames, halfway down Chalk Lane, with the fig tree visible through the side gate. If you can see the takeaway menu lettered on the glass, you're in the right place.</p>
+    </section>
+
+    <section>
+      <h2>Getting here</h2>
+      <ul>
+        <li><strong>On foot or bike:</strong> bike racks are directly outside; the courtyard has space for prams.</li>
+        <li><strong>By train:</strong> eight minutes' walk from Weaver Street station — exit toward the market, then second left.</li>
+        <li><strong>By bus:</strong> routes 14 and 62 stop at the top of Chalk Lane.</li>
+        <li><strong>By car:</strong> street parking on Weaver Street is free for the first hour; there's a paid car park behind the market, four minutes' walk.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <ul>
+        <li>Email: hello@figandfilter.example</li>
+        <li>Phone: (555) 014-2286</li>
+        <li>Catering enquiries: catering@figandfilter.example</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Good to know</h2>
+      <p>The courtyard is dog-friendly; inside is not (sorry — kitchen rules). Big tables can be reserved for groups of six or more by email.</p>
+    </section>
+
+    <section>
+      <a href="menu.html" class="btn-primary">See the full menu →</a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-container">
+      <p><strong>Fig &amp; Filter</strong></p>
+      <p>8 Chalk Lane</p>
+      <p>Open Tuesday to Sunday, 7:30am – 5:00pm</p>
+    </div>
+  </footer>
+
+  <script>
+    const navToggle = document.getElementById('navToggle');
+    const navMenu = document.getElementById('navMenu');
+    navToggle.addEventListener('click', () => {
+      navMenu.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
